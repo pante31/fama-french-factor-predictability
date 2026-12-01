@@ -1,0 +1,8 @@
+# Core analysis dependencies. Python 3.10 or later.
+# Minimum versions; this file is not a locked environment.
+# For the optional notebook interface, also install jupyterlab.
+numpy>=1.26.4
+pandas>=2.2.3
+scipy>=1.13.1
+statsmodels>=0.14.4
+matplotlib>=3.9.2
